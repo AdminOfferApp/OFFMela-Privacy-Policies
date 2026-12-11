@@ -1,329 +1,748 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Privacy Policy — OFF Mela</title>
-<meta name="description" content="Privacy Policy for OFF-MELA.">
-<style>
 
-    :root {
-      --primary: #4F46E5;
-      --primary-dark: #4338CA;
-      --primary-light: #EEF2FF;
-      --text-main: #0F172A;
-      --text-muted: #64748B;
-      --bg-page: #F8FAFC;
-      --bg-card: #FFFFFF;
-      --border: #E2E8F0;
-      --accent: #10B981;
-    }
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background-color: var(--bg-page);
-      color: var(--text-main);
-      line-height: 1.65;
-      -webkit-font-smoothing: antialiased;
-    }
-    header {
-      background: #FFFFFF;
-      border-bottom: 1px solid var(--border);
-      position: sticky;
-      top: 0;
-      z-index: 50;
-    }
-    .header-container {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 1rem 1.5rem;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 0.75rem;
-      text-decoration: none;
-      color: var(--text-main);
-      font-weight: 800;
-      font-size: 1.25rem;
-      letter-spacing: -0.02em;
-    }
-    .brand-badge {
-      background: var(--primary);
-      color: #FFFFFF;
-      width: 34px;
-      height: 34px;
-      border-radius: 10px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 0.9rem;
-      font-weight: 800;
-    }
-    nav a {
-      color: var(--text-muted);
-      text-decoration: none;
-      font-size: 0.9rem;
-      font-weight: 600;
-      margin-left: 1.25rem;
-      transition: color 0.15s ease;
-    }
-    nav a:hover, nav a.active {
-      color: var(--primary);
-    }
-    .hero {
-      background: linear-gradient(180deg, #FFFFFF 0%, var(--bg-page) 100%);
-      padding: 3rem 1.5rem 2rem;
-      border-bottom: 1px solid var(--border);
-    }
-    .hero-content {
-      max-width: 900px;
-      margin: 0 auto;
-    }
-    .meta-tag {
-      display: inline-block;
-      background: #DCFCE7;
-      color: #166534;
-      padding: 0.35rem 0.75rem;
-      border-radius: 9999px;
-      font-size: 0.8rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      margin-bottom: 1rem;
-    }
-    h1 {
-      font-size: 2.25rem;
-      font-weight: 800;
-      letter-spacing: -0.03em;
-      line-height: 1.2;
-      margin-bottom: 0.75rem;
-    }
-    .subtitle {
-      color: var(--text-muted);
-      font-size: 1.05rem;
-    }
-    main {
-      max-width: 900px;
-      margin: 2rem auto 4rem;
-      padding: 0 1.5rem;
-    }
-    .card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 2.5rem;
-      box-shadow: 0 1px 3px rgba(0,0,0,0.02), 0 4px 12px rgba(0,0,0,0.03);
-    }
-    section {
-      margin-bottom: 2.5rem;
-    }
-    section:last-child {
-      margin-bottom: 0;
-    }
-    h2 {
-      font-size: 1.35rem;
-      font-weight: 700;
-      color: var(--text-main);
-      margin-bottom: 1rem;
-      padding-bottom: 0.5rem;
-      border-bottom: 2px solid var(--primary-light);
-    }
-    h3 {
-      font-size: 1.1rem;
-      font-weight: 700;
-      margin: 1.25rem 0 0.5rem;
-      color: #1E293B;
-    }
-    p {
-      color: #334155;
-      margin-bottom: 1rem;
-      font-size: 0.98rem;
-    }
-    ul, ol {
-      margin: 0.75rem 0 1.25rem 1.5rem;
-      color: #334155;
-      font-size: 0.98rem;
-    }
-    li {
-      margin-bottom: 0.5rem;
-    }
-    .highlight-card {
-      background: #F0FDF4;
-      border: 1px solid #BBF7D0;
-      border-radius: 12px;
-      padding: 1.25rem;
-      margin: 1.25rem 0;
-      color: #166534;
-      font-size: 0.95rem;
-    }
-    .contact-card {
-      background: var(--primary-light);
-      border: 1px solid #C7D2FE;
-      border-radius: 12px;
-      padding: 1.5rem;
-      margin-top: 1.5rem;
-    }
-    footer {
-      background: #FFFFFF;
-      border-top: 1px solid var(--border);
-      padding: 2rem 1.5rem;
-      text-align: center;
-      color: var(--text-muted);
-      font-size: 0.88rem;
-    }
-    @media (max-width: 640px) {
-      .card {
-        padding: 1.5rem;
-      }
-      h1 {
-        font-size: 1.75rem;
-      }
-    }
-  
-.doc-bullet { margin-left: 1rem; }
-</style>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — OFF Mela</title>
+    <meta name="description" content="Privacy Policy for OFF-MELA.">
+
+    <style>
+        :root {
+            --primary: #4F46E5;
+            --primary-dark: #4338CA;
+            --primary-light: #EEF2FF;
+            --text-main: #0F172A;
+            --text-muted: #64748B;
+            --bg-page: #F8FAFC;
+            --bg-card: #FFFFFF;
+            --border: #E2E8F0;
+            --accent: #10B981;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-page);
+            color: var(--text-main);
+            line-height: 1.65;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        header {
+            background: #FFFFFF;
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 50;
+        }
+
+        .header-container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 1rem 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+            color: var(--text-main);
+            font-weight: 800;
+            font-size: 1.25rem;
+            letter-spacing: -0.02em;
+        }
+
+        .brand-badge {
+            background: var(--primary);
+            color: #FFFFFF;
+            width: 34px;
+            height: 34px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.9rem;
+            font-weight: 800;
+        }
+
+        nav a {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-left: 1.25rem;
+            transition: color 0.15s ease;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: var(--primary);
+        }
+
+        .hero {
+            background: linear-gradient(180deg, #FFFFFF 0%, var(--bg-page) 100%);
+            padding: 3rem 1.5rem 2rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .meta-tag {
+            display: inline-block;
+            background: #DCFCE7;
+            color: #166534;
+            padding: 0.35rem 0.75rem;
+            border-radius: 9999px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 1rem;
+        }
+
+        h1 {
+            font-size: 2.25rem;
+            font-weight: 800;
+            letter-spacing: -0.03em;
+            line-height: 1.2;
+            margin-bottom: 0.75rem;
+        }
+
+        .subtitle {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 2rem auto 4rem;
+            padding: 0 1.5rem;
+        }
+
+        .card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 2.5rem;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02), 0 4px 12px rgba(0, 0, 0, 0.03);
+        }
+
+        section {
+            margin-bottom: 2.5rem;
+        }
+
+        section:last-child {
+            margin-bottom: 0;
+        }
+
+        h2 {
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: var(--text-main);
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--primary-light);
+        }
+
+        h3 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin: 1.25rem 0 0.5rem;
+            color: #1E293B;
+        }
+
+        p {
+            color: #334155;
+            margin-bottom: 1rem;
+            font-size: 0.98rem;
+        }
+
+        ul,
+        ol {
+            margin: 0.75rem 0 1.25rem 1.5rem;
+            color: #334155;
+            font-size: 0.98rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+        }
+
+        .highlight-card {
+            background: #F0FDF4;
+            border: 1px solid #BBF7D0;
+            border-radius: 12px;
+            padding: 1.25rem;
+            margin: 1.25rem 0;
+            color: #166534;
+            font-size: 0.95rem;
+        }
+
+        .contact-card {
+            background: var(--primary-light);
+            border: 1px solid #C7D2FE;
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        footer {
+            background: #FFFFFF;
+            border-top: 1px solid var(--border);
+            padding: 2rem 1.5rem;
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.88rem;
+        }
+
+        @media (max-width: 640px) {
+            .card {
+                padding: 1.5rem;
+            }
+
+            h1 {
+                font-size: 1.75rem;
+            }
+        }
+
+        .doc-bullet {
+            margin-left: 1rem;
+        }
+    </style>
+
 </head>
+
 <body>
-<header><div class="header-container">
-<a href="../index.html" class="brand"><div class="brand-badge">OM</div><span>OFF Mela</span></a>
-<nav><a href="../terms_and_conditions/index.html">Terms</a><a href="index.html" class="active">Privacy</a><a href="../account_deletion_flow/index.html">Account Deletion</a></nav>
-</div></header>
-<div class="hero"><div class="hero-content">
-<span class="meta-tag"> OFF Mela </span><h1>Privacy Policy</h1>
-<p class="subtitle">Effective Date: 10 December 2026 | Last Updated: 15 December 2026</p>
-</div></div>
-<main><div class="card"><section><h2>1-INTRODUCTION</h2>
-<p>OFF-MELA  APP respects your privacy and recognizes the importance of privacy of its users and the need to protect the personally identifiable information</p>
-<p>(any information by which you can be identified, such as name/ shop name, address/ shop address and mobile/ telephone number) you share with us.</p>
-<p>This Privacy Policy provides for the practices for handling and securing user&#x27;s Personal Information (defined hereunder) by OFF-MELA or its subsidiaries / affiliates.</p>
-<p>This Privacy Policy is applicable to any person (‘User’) who uses/downloads, intends to use/download, or inquire about any product(s) or service(s) made available by OFF-MELA through any of OFF-MELA customer interface channels including its website, mobile app.</p>
-<p>For the purpose of this Privacy Policy, wherever the context so requires &quot;you&quot; or &quot;your&quot; shall mean User and the term &quot;we&quot;, &quot;us&quot;, &quot;our&quot; shall mean OFF-MELA. For the purpose of this Privacy Policy, Website means the website(s) and mobile app means downloadable mobile app [ Android/ ios ].</p>
-<p>We implement industry-standard security measures to protect  from unauthorized access, modification, or deletion.</p>
-<p>By using or accessing the Website or mobile app, the User hereby agrees with the terms of this Privacy Policy and the contents herein. If you disagree with this Privacy Policy please do not use or access our Website or mobile app.</p>
-<p>This Privacy Policy does not apply to any website(s) and mobile apps of third parties, even if their websites/products/Video Links/ Document Links are linked to our Mobile App/ Website.</p>
-<p>Users should take note that information and privacy practices of OFF-MELA’s business partners, advertisers, shops, merchants, sponsors or other sites to which OFF-MELA provides hyperlink(s), may be materially different from this Privacy Policy. Accordingly, it is recommended that you review the privacy statements and policies of any such third parties with whom they interact.</p>
-<p>OFF-MELA will take appropriate steps to protect the information you share with us. We have implemented technology and security features and strict policy guidelines to safeguard the privacy of your personally identifiable information from unauthorized access and improper use or disclosure.</p>
-<p>This Privacy Policy is an integral part of your  with OFF-MELA and all the terms used, but not otherwise defined herein, shall have the respective meanings as ascribed to them in the .</p>
-<section><h2>2-USER PRIVACY POLICY</h2>
-<p>At OFF-MELA, we value your trust and are committed to securing your personal information. This Privacy Policy explains how we collect and handle your account data when you use our Android application.</p>
-<h3>2A. Information We Collect &amp; How We Get It</h3>
-<p>To provide a secure and seamless login experience, we collect limited personal data from your Android device:</p>
-<p>Google Email ID: When you sign up or log in using Google Sign-In, we securely access the Google Email Address linked to your Android device.</p>
-<p>Basic Profile Info: This may include your name and profile picture URL as provided by your Google account configuration.</p>
-<p>We do not access or collect your Google account password, emails, contacts, or any other private data from your Google account.</p>
-<h3>2B. Why We Authenticate Using Your Google Email ID/ How we use the data</h3>
-<p>We use your Google Email ID strictly for core security and account management functions:</p>
-<p>Identity Authentication: To securely log you into the OFF-MELA app without requiring you to create and remember a separate password.</p>
-<p>Account Safety: To verify that you are a real user, preventing spam, bot registration, and unauthorized account access.</p>
-<p>Account Recovery: To help you safely recover your profile data, saved offers, and preferences if you switch or reset your Android device.</p>
-<h3>2C. Data Sharing &amp; Security</h3>
-<p>No Third-Party Access: We never sell, rent, or lease your Google Email ID to advertisers, data brokers, or any third parties.</p>
-<p>Secure Storage: Your authenticated email ID is encrypted and safely transmitted to our servers using secure HTTPS (SSL/TLS) protocols.</p>
-<p>Service Providers: We only process this data through secure authentication infrastructures (such as Google Firebase Authentication) to manage account sessions safely.</p>
-<h3>2D-Your Rights &amp; Data Deletion</h3>
-<p>Revoke Access: You can disconnect OFF-MELA from your Google Account at any moment through your Android phone’s Google Account Security settings.</p>
-<p>Account Deletion: You have the right to delete your profile entirely. If you choose to close your account via the app settings, your Google Email ID and all associated app history will be permanently deleted from our databases.</p>
-<section><h2>3- MERCHANT PRIVACY POLICY</h2>
-<p>At OFF-MELA, we value your privacy and believe in total transparency. This policy outlines exactly what information we collect from our merchant partners and how we use it.</p>
-<h3>3A. Information We Collect</h3>
-<p>We practice strict data minimization. To protect your business privacy,  . We only collect the following business-specific details required to list your store on our platform:</p>
-<p class="doc-bullet">• Shop Name: To identify your business to users.</p>
-<p class="doc-bullet">• Shop Address: To help users find your physical storefront.</p>
-<p class="doc-bullet">• Shop Location (GPS Coordinates): To display your shop accurately on our interactive User  interface.</p>
-<p class="doc-bullet">• Shop Telephone Number: To allow users or support teams to contact your business directly.</p>
-<p class="doc-bullet">• Promotional Media Assets: Offer documents (PDFs) and promotional/marketing videos that you actively choose to upload to showcase your offers/deals/shops.</p>
-<h3>3B. How We Use Your Business Data</h3>
-<p>The limited business data we collect is used solely to power the core features of the OFF-MELA application. This includes:</p>
-<p class="doc-bullet">• Displaying your store profile, location, and contact information to app users.</p>
-<p class="doc-bullet">• Helping users navigate to your store/shop using location-based routing.</p>
-<p class="doc-bullet">• Verifying your business presence to maintain a reliable, spam-free marketplace.</p>
-<h3>3C. Data Sharing &amp; Security</h3>
-<p class="doc-bullet">• Public Display: Because these details serve as your public business listing, your shop name, address, location, and phone number will be visible to all users navigating the OFF-MELA platform.</p>
-<p class="doc-bullet">• No Third-Party Sales: We do not sell, rent, or trade your business information to third-party advertisers or data brokers.</p>
-<p class="doc-bullet">• Data Protection: We implement industry-standard security measures to protect your storefront information from unauthorized access, modification, or deletion.</p>
-<h3>3D. Managing Your Storefront Information</h3>
-<p>You retain full control over your business listing. You can update, correct, or request the complete deletion of your shop’s data and account at any time directly through your merchant dashboard.</p>
-<h3>3E. How We Use &amp; Display Your Media Assets</h3>
-<p>Any marketing materials you upload are used exclusively to power the core discovery features of the OFF-MELA application. By uploading these assets, you understand that:</p>
-<p>Public Visibility: Your promotional PDFs and videos will be broadcast publicly to all app users looking for active deals.</p>
-<p>User Interaction: Users may download your offer PDFs or share your promotional videos within the app framework.</p>
-<p>Hosting: We  these media files on our secure cloud servers to ensure smooth playback for users.</p>
-<h3>3F. Your Responsibilities &amp; Content Ownership (Crucial Clause)</h3>
-<p>Intellectual Property: You retain full ownership and copyright of all promotional videos and PDFs you upload. OFF-MELA does not claim ownership of your marketing content.</p>
-<p>Copyright Compliance: By uploading media, you warrant that you own the rights to the content, including any background music, logos, or images featured in your videos. You agree not to upload content that infringes on third-party intellectual property rights.</p>
-<p>Prohibited Content: You agree not to upload PDFs or videos containing explicit, misleading, fraudulent, or unlawful material. We reserve the right to instantly remove any media that violates our community standards.</p>
-<h3>3G. Deletion of Media Assets</h3>
-<p>Whenever you delete an active offer or close your merchant account, all associated promotional PDFs and videos are automatically purged from our active public databases.</p>
-<p>However, Cached versions may take  to fully clear from server backups.</p>
-<section><h2>4 - DISCLOSURE OF INFORMATION</h2>
-<p>In addition to the circumstances described above, OFF-MELA may disclose User&#x27;s Personal Information if required to do so:</p>
-<p>by law, required by any enforcement authority for investigation, by court order or in reference to any legal process;</p>
-<p>for regulatory, internal compliance and audit exercise(s);</p>
-<p>to secure our systems; or</p>
-<p>to enforce or protect our rights or properties of OFF-MELA or any or all of its affiliates, associates, employees, directors or executives or when we have reason to believe that disclosing Personal Information of User(s) is necessary to identify, contact or bring legal action against someone who may be causing interference with our rights or properties, whether intentionally or otherwise, or when anyone else could be harmed by such activities.</p>
-<p>Such disclosure and storage may take place . In that case,  to you or any third party for any damages howsoever arising from such disclosure and storage.</p>
-<section><h2>5-MANAGING YOUR PERSONAL INFORMATION &amp; ACCOUNT</h2>
-<p>You have full control over your data. Through your OFF-MELA user account, you can:</p>
-<p>View your profile: Access your saved personal information at any time.</p>
-<p>Update your details: Correct or modify your information directly (except for a few mandatory fields required to keep your account functional).</p>
-<p>Delete your data: Remove optional personal details from your account layout whenever you choose.</p>
-<p>Close your account: You have the right to completely delete your account at any time.</p>
-<section><h2>6-HOW LONG DO WE KEEP YOUR PERSONAL INFORMATION?</h2>
-<p>OFF-MELA will retain your Personal Information on its servers for as long as is reasonably necessary for the purposes listed in this policy. In some circumstances we may retain your Personal Information for longer periods of time, for instance where we are required to do so in accordance with any legal, regulatory, tax or accounting requirements.</p>
-<p>Where your personal data is no longer required we will ensure it is either securely deleted or stored in a way which means it will no longer be used by the business.</p>
-<p>In case a user wishes to delete their account, they can do so by accessing the settings page/ profile page.</p>
-<section><h2>7- PERMISSIONS REQUIRED FOR USING OUR MOBILE APPLICATIONS</h2>
-<p>When the OFF-MELA app is installed on your phone or tablet, a few permissions requests appear and are needed for the app to function effectively.  The permissions that OFF-MELA requires and the data that shall be accessed and its use is as below:</p>
-<h3>Android permissions:</h3>
-<p>Device &amp; App history:We need your device permission to get information about your device, like OS (operating system) name, OS version, mobile network, hardware model, unique device identifier, preferred language, etc. Based on these inputs, we intend to optimize your experience with our app, use OS specific capabilities to drive great in-funnel experiences using components of the device&#x27;s OS,(if any) etc.</p>
-<p>Identity: This permission enables us to know about details of your account(s) on your mobile device. We use this info to auto-fill your email ID’s and provide a typing free in-funnel experience. It helps us map email ID’s to a particular user to give you the benefit of facilitating your</p>
-<p>Location: This permission enables us to give you the benefit of location specific deals and provide you a personalized in-funnel experience.</p>
-<h3>LOCATION INFORMATION</h3>
-<p>What we collect: With your permission, we collect your approximate location (and your precise location only where you choose to allow it) while the app is open, to show offers and shops near you and to help you navigate to a shop. [We do not collect your location in the background.]</p>
-<p>Your choice: We ask for permission when you first use a location feature. You may refuse, or later</p>
-<p>withdraw this permission in your device settings. You can then enter a locality manually and the app will still work, although nearby results may be less accurate. A Merchant’s shop location is business information that is displayed publicly (see Section 3).</p>
-<p>How we use it: We use location only to show nearby offers, enable location-based search and routing, and keep the service secure. We do not use it for advertising or profiling, and we do not sell it to anyone.</p>
-<p>Storage: We use your current location to fetch results and [do not keep a history of your location]. [If a last known locality is saved to your profile to pre-fill your area, it can be cleared from the app settings.]</p>
-<p>Sharing and security: Location data is sent over encrypted (HTTPS) connections and is accessible only to authorised personnel and to service providers (such as map and cloud providers) who process it on our behalf, as described in Section 2C.</p>
-<p>Retention and deletion: Location information linked to your account is deleted when you delete your account or clear it in the settings, within the periods stated in Section 6. You can also request deletion through the app or by writing to our Grievance Officer (Section 12).</p>
-<p>Age: Location features are available only to users aged 18 and above.</p>
-<p>When you launch our app, we auto-detect your location so that your nearest city/ village/locality is auto-filled. We also require this permission to recommend you the nearest offers available. Your options are personalized based on your locations.</p>
-<p>Phone: The app requires access to make phone calls so that you can make phone calls to merchants, shop owners etc directly through the app.</p>
-<p>Photo/ Media/ Files:The libraries in the app use these permissions to allow access to the gallery/ SD Cards/ other memory access so as to select the file required for the upload of OFFER document pdf or promotional videos / offer catalogues etc .</p>
-<p>Wi-Fi connection information:When you allow us the permission to detect your Wi-Fi connection, we optimize your experience such as more detailing on maps, better image loading, etc.</p>
-<p>Device ID : This permission is used to detect your Android ID through which we can uniquely identify users.</p>
-<p>Camera:  This permission enables you to use your camera from within the application to upload a new profile picture/ shop picture etc. This permission will also enable you to scan QR codes for easy UPI payments.</p>
-<p>Video/Audio:  This permission enables you to upload videos on our application.</p>
-<p>The audio permission enables us to ensure that the video content that you upload has a clear audio in its background.</p>
-<section><h2>8- STORAGE AND TRACKING TECHNOLOGIES (MOBILE COOKIES)</h2>
-<p>Local Storage &amp; Shared Preferences: We store secure login tokens and your language or theme preferences directly on your device. This keeps you logged in via your Google Email ID so you do not have to sign in every time you open the app.</p>
-<p>Performance Cache: We temporarily cache images and app data on your device to make the app load faster and reduce your mobile data usage.</p>
-<p>However, you can completely clear this stored data at any time by going to your Android device settings.</p>
-<section><h2>9- WITHDRAWAL OF CONSENT AND PERMISSION</h2>
-<p>You may withdraw your consent to submit any or all Personal Information or decline to provide any permissions on its Website as covered above at any time. In case, you choose to do so then your access to the Website may be limited, or we might not be able to provide the services to you.</p>
-<section><h2>10-DATA SECURITY &amp; LIABILITY DISCLAIMER</h2>
-<p>We implement industry-standard safeguards to protect your personal information. However, please note that no method of electronic transmission or digital storage is completely secure.</p>
-<p>While we work tirelessly to keep your data safe, we cannot guarantee its absolute security.  of unauthorized access or data exposure. By downloading and using the OFF-MELA app, you acknowledge and agree that you understand these inherent security limitations.</p>
-<section><h2>11-ELIGIBILITY TO INTERACT/TRANSACT with OFF-MELA</h2>
-<p>You must be at least 18 years of age to interact/transact directly with the OFF-MELA app and also to consent to the processing of your personal data.</p>
-<section><h2>12-CHANGES TO THE PRIVACY POLICY</h2>
-<p>We reserve the right to revise the Privacy Policy from time to time to suit various legal, business and customer requirements.</p>
-<p>We recommend reviewing this page from time to time to stay updated on our latest privacy practices.</p>
-<p>Your continued use of our services after any updates constitutes your acceptance of the revised policy.</p>
-<p>You may submit concerns regarding this Privacy Policy , if any,  via email to us at offmelaapp@gmail.com.</p>
-<p>OFF-MELA shall endeavor to respond to all reasonable concerns and .</p>
-</section></div></main>
-<footer><p>&copy; 2026 OFF-MELA. All Rights Reserved. | <a href="../terms_and_conditions/index.html" style="color:var(--primary); text-decoration:none;">Terms &amp; Conditions</a> | <a href="../account_deletion_flow/index.html" style="color:var(--primary); text-decoration:none;">Account Deletion Workflow</a></p></footer>
-</body></html>
+    <header>
+        <div class="header-container">
+            <a href="../index.html" class="brand">
+                <div class="brand-badge">OM</div><span>OFF Mela</span>
+            </a>
+            <nav><a href="../terms_and_conditions/index.html">Terms</a><a href="index.html" class="active">Privacy</a><a
+                    href="../account_deletion_flow/index.html">Account Deletion</a></nav>
+        </div>
+    </header>
+    <div class="hero">
+        <div class="hero-content">
+            <span class="meta-tag"> OFF Mela </span>
+            <h1>Privacy Policy</h1>
+            <p class="subtitle">Effective Date: 10 December 2026 | Last Updated: 15 December 2026</p>
+        </div>
+    </div>
+    <main>
+        <div class="card">
+
+            <section id="INTRODUCTION">
+                <h2>1-INTRODUCTION</h2>
+                <p>
+                    OFF-MELA APP respects your privacy and recognizes the importance of privacy of its users and the
+                    need to protect
+                    the personally identifiable information
+                    (any information by which you can be identified, such as name/ shop name, address/ shop address and
+                    mobile/
+                    telephone number) you share with us.
+                    This Privacy Policy provides for the practices for handling and securing user's Personal Information
+                    (defined
+                    hereunder) by OFF-MELA or its subsidiaries / affiliates. OFF-MELA is the “Data Fiduciary” for the
+                    purposes of
+                    the Digital Personal Data Protection Act, 2023 (“DPDP Act”) and processes Personal Information in
+                    accordance
+                    with the DPDP Act, the Information Technology Act, 2000 and the rules made under them.
+                    This Privacy Policy is applicable to any person ("User") who uses/downloads, intends to
+                    use/download, or inquire
+                    about any product(s) or service(s) made available by OFF-MELA through any of OFF-MELA customer
+                    interface
+                    channels including its website, mobile app.
+                    For the purpose of this Privacy Policy, wherever the context so requires "you" or "your" shall mean
+                    User and the
+                    term "we", "us", "our" shall mean OFF-MELA. For the purpose of this Privacy Policy, Website means
+                    the website(s)
+                    and mobile app means downloadable mobile app [ Android/ ios ]. “Personal Information” means any
+                    information
+                    relating to an identified or identifiable individual, including the information described in
+                    Sections 2 and 3
+                    below.
+                    We implement industry-standard security measures to protect your information from unauthorized
+                    access,
+                    modification, or deletion.
+                    By using or accessing the Website or mobile app, the User hereby agrees with the terms of this
+                    Privacy Policy
+                    and the contents herein, and, where the law requires your specific consent to process Personal
+                    Information, we
+                    will request it through a clear consent prompt in the app, which you are free to decline or withdraw
+                    at any
+                    time. If you disagree with this Privacy Policy please do not use or access our Website or mobile
+                    app.
+                    This Privacy Policy does not apply to any website(s) and mobile apps of third parties, even if their
+                    websites/products/Video Links/ Document Links are linked to our Mobile App/ Website.
+                    Users should take note that information and privacy practices of OFF-MELA’s business partners,
+                    advertisers,
+                    shops, merchants, sponsors or other sites to which OFF-MELA provides hyperlink(s), may be materially
+                    different
+                    from this Privacy Policy. Accordingly, it is recommended that you review the privacy statements and
+                    policies of
+                    any such third parties with whom they interact.
+                    OFF-MELA will take appropriate steps to protect the information you share with us. We have
+                    implemented
+                    technology and security features and strict policy guidelines to safeguard the privacy of your
+                    personally
+                    identifiable information from unauthorized access and improper use or disclosure.
+                    This Privacy Policy is an integral part of your Terms & Conditions with OFF-MELA and all the terms
+                    used, but not
+                    otherwise defined herein, shall have the respective meanings as ascribed to them in the Terms &
+                    Conditions.
+
+                </p>
+            </section>
+
+
+            <section id="user-privacy">
+                <h2>2-USER PRIVACY POLICY</h2>
+                <p>
+                    At OFF-MELA, we value your trust and are committed to securing your personal information. This
+                    Privacy Policy
+                    explains how we collect and handle your account data when you use our Android application.
+
+                <h4> 2A. Information We Collect & How We Get It</h4>
+
+                <p>
+                    To provide a secure and seamless login experience, we collect limited personal data from your
+                    Android device:
+                    Google Email ID: When you sign up or log in using Google Sign-In, we securely access the Google
+                    Email Address
+                    linked to your Android device.
+                    Basic Profile Info: This may include your name and profile picture URL as provided by your Google
+                    account
+                    configuration.
+                    Other Information: Depending on the permissions you grant (see Section 7), we may also collect your
+                    approximate
+                    or precise location, device and app information (such as OS version, hardware model, language and a
+                    device
+                    identifier), and basic app diagnostics. If you contact us, we keep a record of your communication.
+                    We do not access or collect your Google account password, emails, contacts, or any other private
+                    data from your
+                    Google account.
+                </p>
+                <h4> 2B. Why We Authenticate Using Your Google Email ID/ How we use the data </h4>
+
+                <p>
+                    We use your Google Email ID strictly for core security and account management functions:
+                    Identity Authentication: To securely log you into the OFF-MELA app without requiring you to create
+                    and remember
+                    a separate password.
+                    Account Safety: To verify that you are a real user, preventing spam, bot registration, and
+                    unauthorized account
+                    access.
+                    Account Recovery: To help you safely recover your profile data, saved offers, and preferences if you
+                    switch or
+                    reset your Android device.
+                    Service Delivery: To show you offers and shops near you (with your location permission), remember
+                    your
+                    preferences and send service-related notifications. We will not use your Personal Information for
+                    any other
+                    purpose without informing you and, where required, obtaining your consent.
+                </p>
+
+                <h4> 2C. Data Sharing & Security </h4>
+                <p>
+                    No Third-Party Access: We never sell, rent, or lease your Google Email ID to advertisers, data
+                    brokers, or any
+                    third parties.
+                    Secure Storage: Your authenticated email ID is encrypted and safely transmitted to our servers using
+                    secure
+                    HTTPS (SSL/TLS) protocols.
+                    Service Providers: We only process this data through secure authentication infrastructures (such as
+                    Google
+                    Firebase Authentication) to manage account sessions safely. We may also share Personal Information
+                    with trusted
+                    service providers (for example cloud hosting, analytics, crash reporting, maps and push-notification
+                    providers)
+                    who process it only on our behalf under written confidentiality and security obligations. [List the
+                    actual
+                    providers.]
+                    Cross-border Transfer: Some of these providers (for example Google) may store or process data on
+                    servers outside
+                    India. We transfer Personal Information outside India only as permitted by the DPDP Act and the
+                    rules made under
+                    it.
+                </p>
+                <h4> 2D-Your Rights & Data Deletion </h4>
+                <p>
+                    Revoke Access: You can disconnect OFF-MELA from your Google Account at any moment through your
+                    Android phone’s
+                    Google Account Security settings.
+                    Account Deletion: You have the right to delete your profile entirely. If you choose to close your
+                    account via
+                    the app settings, your Google Email ID and all associated app history will be permanently deleted
+                    from our
+                    databases (except information we are legally required to retain under Section 6, and backup copies,
+                    which are
+                    erased in the ordinary course within [90] days).
+                    How to exercise your rights: If you cannot access the app, write to us at the contact details in
+                    Section 12 and
+                    we will act on a verifiable request within [30] days.
+                </p>
+                </p>
+            </section>
+
+            <section id="merchant-policy">
+                <h2>3- MERCHANT PRIVACY POLICY</h2>
+                <p>At OFF-MELA, we value your privacy and
+                    believe in total transparency.
+                    This policy outlines exactly what
+                    information we collect from our merchant
+                    partners and how we use it.
+
+                </p>
+                <h4>3A. Information We Collect</h4>
+                <p>
+                    We practice strict data minimization.
+                    To protect your business privacy,
+                    we collect only the minimum personal
+                    data needed to operate your listing;
+                    where you are a sole proprietor, your
+                    shop name, address, location and telephone
+                    number may identify you and are treated as
+                    Personal Information under this policy.
+                    We only collect the following
+                    business-specific details required to
+                    list your store on our platform:
+
+                </p>
+                <p class="doc-bullet">• Shop Name: To identify your business to users.
+
+                </p>
+                <p class="doc-bullet">• Shop Address: To help users find your physical storefront.
+
+                </p>
+                <p class="doc-bullet">• Shop Location (GPS Coordinates): To display your shop accurately on our
+                    interactive User interface.
+                </p>
+                <p class="doc-bullet">• Shop Telephone Number: To allow users or support teams to contact your
+                    business directly.
+                </p>
+                <p class="doc-bullet">• Promotional Media Assets: Offer documents (PDFs) and
+                    promotional/marketing videos that you actively choose to upload to showcase your
+                    offers/deals/shops.
+                </p>
+                <p class="doc-bullet">
+                    • Account, Verification & Payment Details: Your login details (such as your Google account email)
+                    and, where needed for verification under the Terms & Conditions, business registration, licence or
+                    tax identifiers (for example GSTIN or trade licence number, if applicable), together with payment
+                    and invoice records for paid services such as Boost.
+
+                </p>
+
+                <h4>3B. How We Use Your Business Data</h4>
+                <p>
+                    The limited business data we collect is used solely to power the core features of the OFF-MELA
+                    application. This includes:
+
+                </p>
+                <p class="doc-bullet">• Displaying your store profile, location, and contact information to app
+                    users.</p>
+                <p class="doc-bullet">• Helping users navigate to your store/shop using location-based routing.
+                </p>
+                <p class="doc-bullet">• Verifying your business presence to maintain a reliable, spam-free
+                    marketplace.</p>
+                <p class="doc-bullet">
+                    Processing Boost payments [if applicable], issuing invoices and complying with tax and other legal
+                    requirements, where applicable.
+
+                </p>
+
+                <h4>3C. Data Sharing & Security</h4>
+                <p class="doc-bullet">• Public Display: Because these details serve as your public business
+                    listing, your shop name, address, location, and phone number will be visible to all users
+                    navigating the OFF-MELA platform.</p>
+                <p class="doc-bullet">• No Third-Party Sales: We do not sell, rent, or trade your business
+                    information to third-party advertisers or data brokers.</p>
+                <p class="doc-bullet">• Data Protection: We implement industry-standard security measures to
+                    protect your storefront information from unauthorized access, modification, or deletion.</p>
+
+                <h4>3D. Managing Your Storefront Information</h4>
+                <p>You retain full control over your business listing. You can update, correct, or request the
+                    complete deletion of your shop’s data and account at any time directly through your merchant
+                    dashboard.</p>
+
+                <h4>3E. How We Use & Display Your Media Assets</h4>
+                <p>
+                    Any marketing materials you upload are used exclusively to power the core discovery features of the
+                    OFF-MELA application. By uploading these assets, you understand that:
+                    Public Visibility: Your promotional PDFs and videos will be broadcast publicly to all app users
+                    looking for active deals.
+                    User Interaction: Users may download your offer PDFs or share your promotional videos within the app
+                    framework.
+                    Hosting: We host and stream these media files on our secure cloud servers to ensure smooth playback
+                    for users.
+
+                </p>
+
+                <h4>3F. Your Responsibilities & Content Ownership </h4>
+                <p>
+                    Intellectual Property: You retain full ownership and copyright of all promotional videos and PDFs
+                    you upload. OFF-MELA does not claim ownership of your marketing content.
+                    Copyright Compliance: By uploading media, you warrant that you own the rights to the content,
+                    including any background music, logos, or images featured in your videos. You agree not to upload
+                    content that infringes on third-party intellectual property rights.
+                    Licence to Display: You grant OFF-MELA a non-exclusive licence to host, display, adapt (for example
+                    resize or reformat) and distribute your uploaded content within the app for as long as the offer is
+                    active, as set out in the Terms & Conditions.
+                    Prohibited Content: You agree not to upload PDFs or videos containing explicit, misleading,
+                    fraudulent, or unlawful material. We reserve the right to instantly remove any media that violates
+                    our community standards.
+
+                </p>
+
+                <h4>3G. Deletion of Media Assets</h4>
+                <p>
+                    Whenever you delete an active offer or close your merchant account, all associated promotional PDFs
+                    and videos are automatically purged from our active public databases.
+                    However, Cached versions may take up to 30 days to fully clear from server backups.
+
+                </p>
+
+            </section>
+
+            <section>
+                <h3>4 - DISCLOSURE OF INFORMATION</h3>
+                <p>
+                    In addition to the circumstances described above, OFF-MELA may disclose User's Personal Information
+                    if required to do so:
+                    by law, required by any enforcement authority for investigation, by court order or in reference to
+                    any legal process;
+                    to our service providers and processors who act on our behalf under written contracts (see Section
+                    2C);
+                    in connection with a merger, acquisition, restructuring or sale of all or part of our business,
+                    provided the recipient continues to protect your Personal Information in line with this Policy;
+                    for regulatory, internal compliance and audit exercise(s);
+                    to secure our systems; or
+                    to enforce or protect our rights or properties of OFF-MELA or any or all of its affiliates,
+                    associates, employees, directors or executives or when we have reason to believe that disclosing
+                    Personal Information of User(s) is necessary to identify, contact or bring legal action against
+                    someone who may be causing interference with our rights or properties, whether intentionally or
+                    otherwise, or when anyone else could be harmed by such activities.
+                    Such disclosure and storage may take place without prior notice to you where the law requires or
+                    permits this (for example where a lawful order prohibits us from informing you). In that case, to
+                    the extent permitted by law, we shall not be liable to you or any third party for any damages
+                    howsoever arising from such disclosure and storage.
+
+                </p>
+            </section>
+
+            <section>
+                <h3>5-MANAGING YOUR PERSONAL INFORMATION & ACCOUNT</h3>
+                <p>
+                    You have full control over your data. Through your OFF-MELA user account, you can:
+                    View your profile: Access your saved personal information at any time.
+                    Update your details: Correct or modify your information directly (except for a few mandatory fields
+                    required to keep your account functional).
+                    Delete your data: Remove optional personal details from your account layout whenever you choose.
+                    Close your account: You have the right to completely delete your account at any time.
+                    Access information: Request a summary of the Personal Information we process and the identities of
+                    the parties with whom we have shared it.
+                    Correction and erasure: Request correction, completion, updating or erasure of your Personal
+                    Information, subject to Section 6.
+                    Nominate: Nominate another individual to exercise your rights if you die or become incapacitated, as
+                    provided under the DPDP Act.
+                    Grievance redressal: Contact our Grievance Officer (Section 12) first. If your complaint is not
+                    resolved, you may complain to the Data Protection Board of India.
+
+                </p>
+            </section>
+
+            <section>
+                <h3>6-HOW LONG DO WE KEEP YOUR PERSONAL INFORMATION?</h3>
+                <p>
+                    OFF-MELA will retain your Personal Information on its servers for as long as is reasonably necessary
+                    for the purposes listed in this policy. In some circumstances we may retain your Personal
+                    Information for longer periods of time, for instance where we are required to do so in accordance
+                    with any legal, regulatory, tax or accounting requirements.
+                    Where your personal data is no longer required we will ensure it is either securely deleted or
+                    stored in a way which means it will no longer be used by the business.
+                    Specific periods: Account data is erased within 30 days of account deletion and from backups within
+                    90 days. Server and security logs are kept for the minimum period required by law (including CERT-In
+                    directions). Tax and payment records ( if Applicable) are kept for six years as required by GST and
+                    other laws. Accounts that remain inactive for 3 months may be deleted after prior notice to you.
+                    In case a user wishes to delete their account, they can do so by accessing the settings page/
+                    profile page.
+
+                </p>
+            </section>
+
+            <section>
+                <h3>7- PERMISSIONS REQUIRED FOR USING OUR MOBILE APPLICATIONS</h3>
+
+                <p>
+                    When the OFF-MELA app is installed on your phone or tablet, a few permissions requests appear and
+                    are needed for the app to function effectively. Each permission is requested when the related
+                    feature is used; you may decline, or later withdraw, any permission in your device settings,
+                    although the related feature may then not work. The permissions that OFF-MELA requires and the data
+                    that shall be accessed and its use is as below:
+                    Android permissions:
+                    Device & App history:We need your device permission to get information about your device, like OS
+                    (operating system) name, OS version, mobile network, hardware model, unique device identifier,
+                    preferred language, etc. Based on these inputs, we intend to optimize your experience with our app,
+                    use OS specific capabilities to drive great in-funnel experiences using components of the device's
+                    OS,(if any) etc.
+                    Identity: This permission enables us to know about details of your account(s) on your mobile device.
+                    We use this info to auto-fill your email ID’s and provide a typing free in-funnel experience. It
+                    helps us map email ID’s to a particular user to give you the benefit of facilitating your Google
+                    Sign-In.
+                    Location: This permission enables us to give you the benefit of location specific deals and provide
+                    you a personalized in-funnel experience. We collect location only while the app is in use and do not
+                    track your location in the background.
+
+                <p> 7A - LOCATION INFORMATION </p>
+                What we collect: With your permission, we collect your approximate location (and your precise
+                location only where you choose to allow it) while the app is open, to show offers and shops near you
+                and to help you navigate to a shop. [We do not collect your location in the background.]
+                Your choice: We ask for permission when you first use a location feature. You may refuse, or later
+                withdraw this permission in your device settings. You can then enter a locality manually and the app
+                will still work, although nearby results may be less accurate. A Merchant’s shop location is
+                business information that is displayed publicly (see Section 3).
+                How we use it: We use location only to show nearby offers, enable location-based search and routing,
+                and keep the service secure. We do not use it for advertising or profiling, and we do not sell it to
+                anyone.
+                Storage: We use your current location to fetch results and [do not keep a history of your location].
+                [If a last known locality is saved to your profile to pre-fill your area, it can be cleared from the
+                app settings.]
+                Sharing and security: Location data is sent over encrypted (HTTPS) connections and is accessible
+                only to authorised personnel and to service providers (such as map and cloud providers) who process
+                it on our behalf, as described in Section 2C.
+                Retention and deletion: Location information linked to your account is deleted when you delete your
+                account or clear it in the settings, within the periods stated in Section 6. You can also request
+                deletion through the app or by writing to our Grievance Officer (Section 12).
+                Age: Location features are available only to users aged 18 and above.
+                When you launch our app, we auto-detect your location so that your nearest city/ village/locality is
+                auto-filled. We also require this permission to recommend you the nearest offers available. Your
+                options are personalized based on your locations.
+                Phone: The app requires access to make phone calls so that you can make phone calls to merchants,
+                shop owners etc directly through the app.
+                Photo/ Media/ Files:The libraries in the app use these permissions to allow access to the gallery/
+                SD Cards/ other memory access so as to select the file required for the upload of OFFER document pdf
+                or promotional videos / offer catalogues etc .
+                Wi-Fi connection information:When you allow us the permission to detect your Wi-Fi connection, we
+                optimize your experience such as more detailing on maps, better image loading, etc.
+                Device ID : This permission is used to detect your Android ID through which we can uniquely identify
+                users. [We do not use this identifier for advertising.]
+                Camera: This permission enables you to use your camera from within the application to upload a new
+                profile picture/ shop picture etc. This permission will also enable you to scan QR codes for easy
+                UPI payments.
+                Video/Audio: This permission enables you to upload videos on our application.
+                The audio permission enables us to ensure that the video content that you upload has a clear audio
+                in its background.
+
+                </p>
+
+            </section>
+
+            <section>
+                <h3>8- STORAGE AND TRACKING TECHNOLOGIES (MOBILE COOKIES)</h3>
+                <p>
+                    Local Storage & Shared Preferences: We store secure login tokens and your language or theme
+                    preferences directly on your device. This keeps you logged in via your Google Email ID so you do not
+                    have to sign in every time you open the app.
+                    Performance Cache: We temporarily cache images and app data on your device to make the app load
+                    faster and reduce your mobile data usage.
+                    However, you can completely clear this stored data at any time by going to your Android device
+                    settings.
+
+                </p>
+
+            </section>
+
+            <section>
+                <h3>9- WITHDRAWAL OF CONSENT AND PERMISSION</h3>
+                <p>
+                    You may withdraw your consent to submit any or all Personal Information or decline to provide any
+                    permissions on its Website as covered above at any time. In case, you choose to do so then your
+                    access to the Website may be limited, or we might not be able to provide the services to you.
+                    You can withdraw consent as easily as you gave it, through the app settings or by writing to us
+                    (Section 12). Withdrawal does not affect the lawfulness of processing carried out before it. After
+                    withdrawal we will stop processing the relevant Personal Information (and ask our processors to
+                    stop) unless the law requires us to retain it.
+
+                </p>
+            </section>
+
+            <section>
+                <h3>10-DATA SECURITY & LIABILITY DISCLAIMER</h3>
+                <p>
+                    We implement industry-standard safeguards to protect your personal information. However, please note
+                    that no method of electronic transmission or digital storage is completely secure.
+                    While we work tirelessly to keep your data safe, we cannot guarantee its absolute security. There
+                    always remains a residual risk of unauthorized access or data exposure. By downloading and using the
+                    OFF-MELA app, you acknowledge and agree that you understand these inherent security limitations.
+                    Personal data breach: If a personal data breach occurs, we will notify the Data Protection Board of
+                    India and affected users as required by the DPDP Act and the rules made under it, and will report
+                    cyber incidents to CERT-In within the time prescribed by law. Access to Personal Information is
+                    limited to authorised personnel who need it for the purposes described in this policy.
+
+                </p>
+            </section>
+
+            <section>
+                <h3>11-ELIGIBILITY TO INTERACT/TRANSACT with OFF-MELA</h3>
+                <p>
+                    You must be at least 18 years of age to interact/transact directly with the OFF-MELA app and also to
+                    consent to the processing of your personal data.
+                    We do not knowingly collect Personal Information of anyone under 18, and we do not track or target
+                    such persons with advertising. If we learn that we have done so, we will delete the information and
+                    close the account.
+
+                </p>
+
+            </section>
+
+            <section>
+                <h3>12-CHANGES TO THE PRIVACY POLICY</h3>
+                <p>
+                    We reserve the right to revise the Privacy Policy from time to time to suit various legal, business
+                    and customer requirements.
+                    We recommend reviewing this page from time to time to stay updated on our latest privacy practices.
+                    Where we make material changes, we will notify you through the app or by email and, where the law
+                    requires, seek your fresh consent. Your continued use of our services after any updates constitutes
+                    your acceptance of the revised policy.
+                    You may submit concerns regarding this Privacy Policy , if any, via email to us at
+                    offmelaapp@gmail.com.
+                    OFF-MELA shall endeavor to respond to all reasonable concerns and enquiries.
+                    We will acknowledge your complaint within 24 hours and aim to resolve it within 15 days of receipt,
+                    or sooner where the law requires.
+                </p>
+                <p> Grievance Officer / Data Protection
+                    contact: Name: [NAME],
+                    Designation: [DESIGNATION],
+                    Email: [GRIEVANCE EMAIL],
+                    Phone: [PHONE],
+                    Address: [REGISTERED ADDRESS], Kerala, India.
+
+                </p>
+            </section>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2026 OFF-MELA. All Rights Reserved. | <a href="../terms_and_conditions/index.html"
+                style="color:var(--primary); text-decoration:none;">Terms &amp; Conditions</a> | <a
+                href="../account_deletion_flow/index.html" style="color:var(--primary); text-decoration:none;">Account
+                Deletion Workflow</a></p>
+    </footer>
+</body>
+
+</html>
 
 Page 1 of 8
